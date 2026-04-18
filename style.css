@@ -1,0 +1,107 @@
+:root {
+  --bg: #f4f7ff;
+  --card-bg: #ffffff;
+  --text: #1f2937;
+  --subtle: #6b7280;
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --border: #e5e7eb;
+  --shadow: 0 10px 30px rgba(31, 41, 55, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(140deg, #eef2ff 0%, var(--bg) 60%);
+  color: var(--text);
+}
+
+.app-shell {
+  width: min(980px, 92%);
+  margin: 2.5rem auto;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.app-header p {
+  margin-top: 0.5rem;
+  color: var(--subtle);
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+  padding: 1.1rem;
+}
+
+.card-title {
+  margin-top: 0;
+}
+
+.input-group {
+  margin-bottom: 0.8rem;
+}
+
+.input-group label {
+  display: block;
+  font-size: 0.92rem;
+  margin-bottom: 0.3rem;
+  color: var(--subtle);
+}
+
+input {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.65rem 0.75rem;
+  font-size: 1rem;
+}
+
+input:focus {
+  outline: 2px solid rgba(79, 70, 229, 0.15);
+  border-color: var(--primary);
+}
+
+.btn {
+  width: 100%;
+  border: 0;
+  border-radius: 10px;
+  background: var(--primary);
+  color: #fff;
+  padding: 0.68rem 0.9rem;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.btn:hover {
+  background: var(--primary-hover);
+}
+
+.result {
+  min-height: 1.3rem;
+  margin-top: 0.9rem;
+  margin-bottom: 0;
+  font-weight: 600;
+}
